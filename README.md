@@ -12,6 +12,15 @@ A local-first AI application that transforms meeting recordings into transcripts
 - Extract discussion points, decisions, and action items.
 - Export meeting minutes as Markdown.
 
+
+## Screenshots
+
+### Dashboard
+![MeetMind Dashboard](docs/screenshots/dashboard.png)
+
+### Meeting Details
+![Meeting Details](docs/screenshots/meeting-details.png)
+
 ## Tech Stack
 
 ### Frontend
