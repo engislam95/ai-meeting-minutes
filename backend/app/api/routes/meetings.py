@@ -90,7 +90,10 @@ async def upload_meeting(background_tasks: BackgroundTasks,
         await file.close()
 
 
-@router.get("/{meeting_id}/status")
+@router.get(
+    "/{meeting_id}/status",
+    response_model=MeetingResponse,
+)
 async def get_meeting_status(meeting_id: str):
     meeting = get_meeting(meeting_id)
 
@@ -100,10 +103,7 @@ async def get_meeting_status(meeting_id: str):
             detail="Meeting not found.",
         )
 
-    return {
-        "id": meeting["id"],
-        "status": meeting["status"],
-    }
+    return meeting
 
 
 
